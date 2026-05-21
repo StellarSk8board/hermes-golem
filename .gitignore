@@ -1,0 +1,23 @@
+# Binaries
+*.exe
+hermes-windows-agent
+
+# Go
+vendor/
+*.sum
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Test coverage
+*.out
+coverage.txt
+
+# Config (runtime-generated)
+internal/config/config.go
